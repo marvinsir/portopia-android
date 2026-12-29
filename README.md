@@ -2,7 +2,7 @@
 
 **English** · [日本語](README.ja.md) · [繁體中文](README.zh-Hant.md)
 
-RetroCase is a native Android mystery engine. Start with **The Missing Notebook**, an independent demo where an old railway ticket may help you find a notebook that vanished from an office. **Original game data is not included.** The prototype ships with its own scenario, dialogue and line art.
+RetroCase is a native Android mystery engine. **The Missing Notebook** is an original short case you can play from start to finish as soon as you install the APK. A notebook has vanished from an office. Where will an old train ticket lead you? The story, dialogue and line art were created for this prototype. No extra files are needed to play.
 
 [**Promotional poster**](docs/RetroCase-v0.1.1-Poster.png)
 
